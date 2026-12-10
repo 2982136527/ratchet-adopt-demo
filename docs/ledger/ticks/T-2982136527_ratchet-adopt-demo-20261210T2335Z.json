@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "tick_id": "T-2982136527_ratchet-adopt-demo-20261210T2335Z",
+  "repo": "2982136527/ratchet-adopt-demo",
+  "status": "complete",
+  "started_at": "2026-12-10T23:35:49.142Z",
+  "finished_at": "2026-12-10T23:35:52.946Z",
+  "window": {
+    "from": "2026-11-14T00:00:00.000Z",
+    "to": "2026-12-10T23:35:49.140Z",
+    "manual": true
+  },
+  "watermarks": {
+    "commits": {
+      "before": null,
+      "after": "945abd618b9b39cd7ba6bbe5fc75a47905adaaa3"
+    },
+    "prs": {
+      "before": null,
+      "after": "1"
+    },
+    "issues": {
+      "before": null,
+      "after": "0"
+    },
+    "releases": {
+      "before": null,
+      "after": "0"
+    },
+    "checks": {
+      "before": null,
+      "after": "48673860351"
+    }
+  },
+  "scanners": [
+    {
+      "id": "S1",
+      "version": "0.2.0"
+    },
+    {
+      "id": "S2",
+      "version": "0.2.0"
+    },
+    {
+      "id": "S3",
+      "version": "0.2.0"
+    },
+    {
+      "id": "S4",
+      "version": "0.2.0"
+    }
+  ],
+  "stats": {
+    "merged_prs": 1,
+    "classified_prs": 1,
+    "excluded_prs": 0,
+    "findings": 0,
+    "new_candidates": 0,
+    "updated_entries": 0,
+    "promotions_proposed": 0,
+    "skipped_candidates": 0,
+    "api_calls": 8
+  },
+  "coverage": 1,
+  "classifications": [
+    {
+      "pr": 1,
+      "verdict": "reviewed",
+      "reason": null
+    }
+  ],
+  "findings": [],
+  "skipped": [],
+  "errors": [],
+  "cost": {
+    "model": null,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "usd": 0,
+    "api_calls": 8
+  }
+}

@@ -1,6 +1,37 @@
 schema_version: 1
 repo: 2982136527/ratchet-adopt-demo
-updated_at: "2026-12-10T23:28:44.055Z"
-last_tick_id: null
-reviewed_through: {}
+updated_at: "2026-12-10T23:35:49.140Z"
+last_tick_id: T-2982136527_ratchet-adopt-demo-20261210T2335Z
+reviewed_through:
+  checks:
+    at: "2026-12-10T23:20:49.140Z"
+    id: "48673860351"
+    overlap_hours: 24
+    lag_minutes: 15
+    untrusted: false
+  commits:
+    at: "2026-12-10T23:30:49.140Z"
+    id: 945abd618b9b39cd7ba6bbe5fc75a47905adaaa3
+    overlap_hours: 48
+    lag_minutes: 5
+    untrusted: false
+  issues:
+    at: "2026-12-10T23:25:49.140Z"
+    id: "0"
+    overlap_hours: 72
+    lag_minutes: 10
+    untrusted: false
+  prs:
+    at: "2026-12-10T23:30:49.140Z"
+    id: "1"
+    overlap_hours: 48
+    lag_minutes: 5
+    untrusted: false
+  releases:
+    at: "2026-12-10T23:25:49.140Z"
+    id: "0"
+    overlap_hours: 72
+    lag_minutes: 10
+    untrusted: false
+    tag: none
 history_rewritten: []
